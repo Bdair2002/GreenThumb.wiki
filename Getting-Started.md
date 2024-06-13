@@ -1,4 +1,4 @@
-# Usage
+### ### ## # # Usage
 
 Welcome to the GreenThumb usage guide! This page will help you understand how to use the GreenThumb application, including accessing various features and endpoints.
 
@@ -23,14 +23,14 @@ GreenThumb provides several RESTful API endpoints to interact with the system pr
 - **Register a new user:**
   - `POST /GreenThumb/v1/users/signup`
   - Request body: 
-`{
-    "username": "Bdair2002",
-    "firstname": "Maohammad",
-    "lastname": "Bdair",
-    "email": "bdair@email.com",
-    "password": "12345",
-    "passwordconfirm": "12345"
-}`
+`{  
+    "username": "Bdair2002",  
+    "firstname": "Maohammad",  
+    "lastname": "Bdair",  
+    "email": "bdair@email.com",  
+    "password": "12345",  
+    "passwordconfirm": "12345"  
+}`  
   - Response: 
 `
 {
