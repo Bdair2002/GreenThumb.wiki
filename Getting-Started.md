@@ -293,13 +293,42 @@ GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
             {
                 "id": 25,
                 "OwnerID": 1,
-                "Tools": "machine 5",
+                "Tools": "machine 6",
                 "Sold": false,
-                "Description": "machine5 for sale",
+                "Description": "machine6 for sale",
                 "createdAt": "2024-06-13T21:28:42.000Z",
                 "updatedAt": "2024-06-13T21:28:42.000Z"
-            }
+            },
+
         ]
+    }
+}
+```
+
+- **Create a resource:**
+  - `PATCH /GreenThumb/v1/resources/`
+  - request body: 
+```json
+{ 
+    "Tools": "machine 6",
+    "Sold": "false",
+    "Description": "machine6 for sale"
+}
+```
+  - Response: 
+```json
+{
+    "status": "success",
+    "data": {
+        "data": {
+            "id": 25,
+            "Tools": "machine 6",
+            "Sold": false,
+            "Description": "machine6 for sale",
+            "OwnerID": 1,
+            "updatedAt": "2024-06-13T22:36:10.258Z",
+            "createdAt": "2024-06-13T22:36:10.258Z"
+        }
     }
 }
 ```
@@ -318,6 +347,110 @@ GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
 
 - **Delete a resource:**
   - `DELETE /GreenThumb/v1/resources/:id`
+  - Request body: Empty
+  - Response: Status message
+
+### Articles Endpoints
+
+- **Get all articles:**
+  - `GET /GreenThumb/v1/articles/`
+  - Request body: Empty
+  - Response: 
+```json
+{
+    "status": "success",
+    "results": 2,
+    "data": {
+        "data": [
+            {
+                "id": 1,
+                "Publisher_ID": 1,
+                "Title": "Growing Conditions",
+                "Description": "i followed the best growing conditions and my plots growed so fast!",
+                "createdAt": "2024-06-13T22:27:12.000Z",
+                "updatedAt": "2024-06-13T22:27:12.000Z"
+            },
+            {
+                "id": 2,
+                "Publisher_ID": 1,
+                "Title": "Beware of Insects",
+                "Description": "Insects can pose a threat to plants by spreading diseases and causing damage, so it's crucial to protect your plants from 
+                 these pests.",
+                "createdAt": "2024-06-13T22:30:50.000Z",
+                "updatedAt": "2024-06-13T22:30:50.000Z"
+            }
+        ]
+    }
+}
+```
+
+- **Get articles by publisher:**
+  - `GET /GreenThumb/v1/articles/publisher/:id`
+  - Request body: Empty
+  - Response: 
+```json
+[
+    {
+        "id": 1,
+        "Publisher_ID": 1,
+        "Title": "Growing Conditions",
+        "Description": "i followed the best growing conditions and my plots growed so fast!",
+        "createdAt": "2024-06-13T22:27:12.000Z",
+        "updatedAt": "2024-06-13T22:27:12.000Z"
+    },
+    {
+        "id": 2,
+        "Publisher_ID": 1,
+        "Title": "Beware of Insects",
+        "Description": "Insects can pose a threat to plants by spreading diseases and causing damage, so it's crucial to protect your plants from these 
+         pests.",
+        "createdAt": "2024-06-13T22:30:50.000Z",
+        "updatedAt": "2024-06-13T22:30:50.000Z"
+    }
+]
+```
+
+- **Create an article:**
+  - `PATCH /GreenThumb/v1/articles/`
+  - request body: 
+```json
+{ 
+    "Title": "Beware of Insects",
+    "Description": "Insects can pose a threat to plants by spreading diseases and causing damage, so it's crucial to protect your plants from these 
+     pests."
+}
+```
+  - Response: 
+```json
+{
+    "status": "success",
+    "data": {
+        "data": {
+            "id": 2,
+            "Title": "Beware of Insects",
+            "Description": "Insects can pose a threat to plants by spreading diseases and causing damage, so it's crucial to protect your plants from 
+             these pests.",
+            "Publisher_ID": 1,
+            "updatedAt": "2024-06-13T22:30:50.912Z",
+            "createdAt": "2024-06-13T22:30:50.912Z"
+        }
+    }
+}
+```
+
+- **Update an article:**
+  - `PATCH /GreenThumb/v1/articles/:id`
+  - request body: 
+```json
+{ 
+    "Title": "i planted my last plot",
+    "Description": "i planted carrot in my last plot i hope it grew well at the end of the season"
+}
+```
+  - Response: Status message
+
+- **Delete an article:**
+  - `DELETE /GreenThumb/v1/articles/:id`
   - Request body: Empty
   - Response: Status message
 Happy gardening with GreenThumb!
