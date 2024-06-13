@@ -1,11 +1,9 @@
-### ### ## # # Usage
-
 Welcome to the GreenThumb usage guide! This page will help you understand how to use the GreenThumb application, including accessing various features and endpoints.
 
 ## Table of Contents
 
 1. [Accessing the Application](#accessing-the-application)
-2. [User Registration and Authentication](#user-registration-and-authentication)
+2. [API Endpoints](#api-endpoints)
 3. [Managing Plants](#managing-plants)
 4. [Watering Schedule](#watering-schedule)
 5. [API Endpoints](#api-endpoints)
@@ -19,6 +17,20 @@ Once you have set up and started the application as described in the Home page, 
 GreenThumb provides several RESTful API endpoints to interact with the system programmatically. Below are some of the key endpoints:
 
 ### User Endpoints
+
+Note: for any GET request that is used to get All kind of data, such as get all resources, get all articles, get all partnerships etc... you can use our advanced filtering api as follows
+
+
+`/resource?sort=value&limit=value&value[operator]-value for example: GET /events?id=1 will get events that have id =1`
+
+
+GET /events?id[gt]=1 will get events that have id greater than 1
+
+operators supported are: gt (greater than), gte (greater than or equal), It (less than), Ite (less than or equal)
+
+GET /events?sort=id will get events and sort them Ascending by id, GET /events?sort=-id will get events and sort them Descending by id
+
+GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
 
 - **Register a new user:**
   - `POST /GreenThumb/v1/users/signup`
