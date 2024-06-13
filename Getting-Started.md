@@ -148,7 +148,7 @@ GreenThumb provides several RESTful API endpoints to interact with the system pr
 ```json
 {
     "status": "success",
-    "results": 5,
+    "results": 2,
     "data": {
         "data": [
             {
