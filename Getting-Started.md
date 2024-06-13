@@ -415,8 +415,7 @@ pests.",
 ```json
 { 
     "Title": "Beware of Insects",
-    "Description": "Insects can pose a threat to plants by spreading diseases and causing damage, so it's crucial to protect your plants from these 
-     pests."
+    "Description": "Insects can pose a threat to plants by spreading diseases and causing damage, so it's crucial to protect your plants."
 }
 ```
   - Response: 
@@ -427,8 +426,7 @@ pests.",
         "data": {
             "id": 2,
             "Title": "Beware of Insects",
-            "Description": "Insects can pose a threat to plants by spreading diseases and causing damage, so it's crucial to protect your plants from 
-             these pests.",
+            "Description": "Insects can pose a threat to plants by spreading diseases and causing damage, so it's crucial to protect your plants",
             "Publisher_ID": 1,
             "updatedAt": "2024-06-13T22:30:50.912Z",
             "createdAt": "2024-06-13T22:30:50.912Z"
