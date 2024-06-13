@@ -21,8 +21,36 @@ GreenThumb provides several RESTful API endpoints to interact with the system pr
 ### User Endpoints
 
 - **Register a new user:**
-  - `POST /api/register`
-  - Request body: `{ "username": "user", "email": "user@example.com", "password": "password" }`
+  - `POST /GreenThumb/v1/users/signup`
+  - Request body: 
+`{
+    "username": "Bdair2002",
+    "firstname": "Maohammad",
+    "lastname": "Bdair",
+    "email": "bdair@email.com",
+    "password": "12345",
+    "passwordconfirm": "12345"
+}`
+  - Response: 
+`
+{
+    "status": "success",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzE4MzA1MzM5LCJleHAiOjE3MTgzOTE3Mzl9.eOyhzhykP_ZgzUcsNieJ_bSKqIEWjLXwQCpi5unEWDI",
+    "data": {
+        "user": {
+            "role": "user",
+            "id": 1,
+            "username": "Bdair2002",
+            "firstname": "Maohammad",
+            "lastname": "Bdair",
+            "email": "bdair@email.com",
+            "updatedAt": "2024-06-13T19:02:18.532Z",
+            "createdAt": "2024-06-13T19:02:18.532Z",
+            "passwordChangedAt": 1718305337978
+        }
+    }
+}
+`
 
 - **Login:**
   - `POST /api/login`
