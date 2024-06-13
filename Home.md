@@ -29,6 +29,8 @@ The **docker** folder contains the Dockerfile to set up Mysql in the docker imag
 
 The **db_associations** folder contains all the database relations and defines the necessary foreign keys. 
 
+The **middleware** folder contains the middlewares used in the routes, to handle each request and do different tasks.
+
 This File structuring system is following the MVC standards, and we worked around it because it makes it easier for us to add up new features, maintain the code and scale it, we don't need more complex systems because our project is fairly simple and does not require heavy testing.
 # Setting Up The Project
 
