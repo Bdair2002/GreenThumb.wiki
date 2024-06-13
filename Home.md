@@ -112,3 +112,7 @@ If you prefer to use Docker, follow these steps:
 ## API Documentation
 
 To explore and test the API endpoints, you can use [Postman](https://www.postman.com/). Import the Postman collection from the repository to get started.
+
+## UML Diagram
+![AdvancedSWE_UML-1 drawio](https://github.com/Bdair2002/GreenThumb/assets/107470382/460f71c6-e17b-4f5d-8537-f7db4f35d0c9)
+
