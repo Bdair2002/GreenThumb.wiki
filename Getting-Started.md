@@ -21,7 +21,9 @@ GreenThumb provides several RESTful API endpoints to interact with the system pr
 Note: for any GET request that is used to get All kind of data, such as get all resources, get all articles, get all partnerships etc... you can use our advanced filtering api as follows
 
 
-`/resource?sort=value&limit=value&value[operator]-value for example: GET /events?id=1 will get events that have id =1`
+`/resource?sort=value&limit=value&value[operator]-value`
+ 
+example: GET /events?id=1 will get events that have id =1
 
 
 GET /events?id[gt]=1 will get events that have id greater than 1
