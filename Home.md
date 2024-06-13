@@ -4,6 +4,8 @@ Our main goal for this project was to build a well-structured application with t
 
 In addition to MVC, we have implemented the Factory Design Pattern to manage object creation, promoting code reusability and adhering to good design principles. This pattern helps us achieve a clean and modular code structure, making it easier to extend and maintain the application.
 
+We also used Sequelize, which is an ORM (Object Relational Mapper), to handle database interactions efficiently. Sequelize simplifies the process of defining models for our application, mapping them to database tables, and performing CRUD operations. It provides powerful features such as migrations, associations between models, and support for multiple database dialects, ensuring robust and scalable data management.
+
 Throughout the development process, we have focused on following best practices and good design principles, ensuring that the GreenThumb project is robust, scalable, and easy to work with. Whether you are a developer looking to contribute or a user wanting to understand more about the project, this wiki aims to provide comprehensive information and documentation to help you get started.
 ## File Structure
 
