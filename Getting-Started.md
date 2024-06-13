@@ -221,9 +221,9 @@ GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
   - request body: 
 ```json
 {
-    "Garden_ID": "id",
-    "Volunteers":"num",
-    "Description": "description"
+    "Garden_ID": "5",
+    "Volunteers":"2",
+    "Description": "Cleaning Gardens"
 }
 ```
   - Response: Status message
@@ -453,4 +453,5 @@ GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
   - `DELETE /GreenThumb/v1/articles/:id`
   - Request body: Empty
   - Response: Status message
+
 Happy gardening with GreenThumb!
