@@ -91,7 +91,7 @@ If you prefer to use Docker, follow these steps:
 1. **Build the Docker image:**
 
     ```sh
-    docker build -t greenthumb .
+    docker build -t mysql_db .
     ```
 
 2. **Run the Docker container:**
