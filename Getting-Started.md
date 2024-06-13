@@ -16,9 +16,10 @@ Once you have set up and started the application as described in the Home page, 
 
 GreenThumb provides several RESTful API endpoints to interact with the system programmatically. Below are some of the key endpoints:
 
-### User Endpoints
 
-Note: for any GET request that is used to get All kind of data, such as get all resources, get all articles, get all partnerships etc... you can use our advanced filtering api as follows
+***
+
+_Note: for any GET request that is used to get All kind of data, such as get all resources, get all articles, get all partnerships etc... you can use our advanced filtering api as follows_
 
 
 `/resource?sort=value&limit=value&value[operator]-value`
@@ -33,6 +34,10 @@ operators supported are: gt (greater than), gte (greater than or equal), It (les
 GET /events?sort=id will get events and sort them Ascending by id, GET /events?sort=-id will get events and sort them Descending by id
 
 GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
+
+***
+
+### User Endpoints
 
 - **Register a new user:**
   - `POST /GreenThumb/v1/users/signup`
