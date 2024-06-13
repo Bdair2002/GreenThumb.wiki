@@ -23,16 +23,18 @@ GreenThumb provides several RESTful API endpoints to interact with the system pr
 - **Register a new user:**
   - `POST /GreenThumb/v1/users/signup`
   - Request body: 
-`{  
+```json
+{  
     "username": "Bdair2002",  
     "firstname": "Maohammad",  
     "lastname": "Bdair",  
     "email": "bdair@email.com",  
     "password": "12345",  
-    "passwordconfirm": "12345"  
-}`  
+    "passwordconfirm": "12345"
+}
+``` 
   - Response: 
-`
+```json
 {
     "status": "success",
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzE4MzA1MzM5LCJleHAiOjE3MTgzOTE3Mzl9.eOyhzhykP_ZgzUcsNieJ_bSKqIEWjLXwQCpi5unEWDI",
@@ -50,15 +52,20 @@ GreenThumb provides several RESTful API endpoints to interact with the system pr
         }
     }
 }
-`
+```
 
 - **Login:**
   - `POST /GreenThumb/v1/users/login`
-  - Request body: `{
+  - Request body: 
+```json
+{
     "email": "bdair@email.com",
     "password": "12345"
-}`
-  - Response : {
+}
+```
+  - Response : 
+```json
+{
     "status": "success",
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzE4MzA1ODkwLCJleHAiOjE3MTgzOTIyOTB9.QyhaS-uGz1k0OkBA4QLkf6h_jWHQpmmZYkmQfRjFycE",
     "data": {
@@ -76,42 +83,222 @@ GreenThumb provides several RESTful API endpoints to interact with the system pr
         }
     }
 }
+```
 
 - **Forget Password:**
   - `POST /GreenThumb/v1/users/forgotPassword`
-  - Request body: `{"email" : "bdair@email.com"}`
-  - Response: `{
+  - Request body: 
+```json
+{"email" : "bdair@email.com"}
+```
+  - Response: 
+```json
+{
     "status": "success",
     "message": "Token sent to email!"
-}`
+}
+```
 
 - **Reset Password:**
   - `POST /GreenThumb/v1/users/resetPassword`
-  - Request body: `{
+  - Request body: 
+```json
+{
     "password" : "123",
     "passwordconfirm": "123"
-}`
-  - Response: `{
+}
+```
+  - Response: 
+```json
+{
     "status": "success",
     "message": "Token sent to email!"
-}`
+}
+```
+
+- **Update Password:**
+  - `POST /GreenThumb/v1/users/updatePassword`
+  - Request body:
+```json
+{
+    "password" : "123",
+    "passwordconfirm": "123"
+}
+```
+  - Response:  
 
 ### Plant Endpoints
 
 - **Get all plants:**
   - `GET /api/plants`
-  - Response: List of plants
 
-- **Add a new plant:**
-  - `POST /api/plants`
-  - Request body: `{ "name": "Plant Name", "species": "Plant Species", "wateringSchedule": "Schedule" }`
 
-- **Update a plant:**
-  - `PUT /api/plants/:id`
-  - Request body: `{ "name": "Updated Name", "species": "Updated Species", "wateringSchedule": "Updated Schedule" }`
+
 
 - **Delete a plant:**
   - `DELETE /api/plants/:id`
   - Response: Status message
 
+### Events Endpoints
+
+- **Get all events:**
+  - `GET /GreenThumb/v1/events/`
+  - Request body: Empty
+  - Response: 
+```json
+{
+    "status": "success",
+    "results": 5,
+    "data": {
+        "data": [
+            {
+                "id": 5,
+                "Garden_ID": 5,
+                "Volunteers": 2,
+                "Description": "Cleaning Gardens",
+                "createdAt": "2024-06-13T21:03:18.000Z",
+                "updatedAt": "2024-06-13T22:09:13.000Z"
+            },
+            {
+                "id": 6,
+                "Garden_ID": 5,
+                "Volunteers": 2,
+                "Description": "Cleaning Gardens",
+                "createdAt": "2024-06-13T21:15:17.000Z",
+                "updatedAt": "2024-06-13T22:09:10.000Z"
+            }
+        ]
+    }
+}
+```
+
+- **Get events in a garden:**
+  - `GET /GreenThumb/v1/events/garden/:id`
+  - Request body: Empty
+  - Response: 
+```json
+[
+    {
+        "id": 5,
+        "Garden_ID": 5,
+        "Volunteers": 2,
+        "Description": "Cleaning Gardens",
+        "createdAt": "2024-06-13T21:03:18.000Z",
+        "updatedAt": "2024-06-13T22:09:13.000Z"
+    },
+    {
+        "id": 6,
+        "Garden_ID": 5,
+        "Volunteers": 2,
+        "Description": "Cleaning Gardens",
+        "createdAt": "2024-06-13T21:15:17.000Z",
+        "updatedAt": "2024-06-13T22:09:10.000Z"
+    }
+]
+```
+
+- **Update an event:**
+  - `PATCH /GreenThumb/v1/events/:id`
+  - request body: 
+```json
+{
+    "Garden_ID": "id",
+    "Volunteers":"num",
+    "Description": "description"
+}
+```
+  - Response: Status message
+
+- **Delete an event:**
+  - `DELETE /GreenThumb/v1/events/:id`
+  - Request body: Empty
+  - Response: Status message
+
+### Resources Endpoints
+
+- **Get all resources:**
+  - `GET /GreenThumb/v1/resources/`
+  - Request body: Empty
+  - Response: 
+```json
+{
+    "status": "success",
+    "results": 6,
+    "data": {
+        "data": [
+            {
+                "id": 20,
+                "OwnerID": 1,
+                "Tools": "machine 2",
+                "Sold": false,
+                "Description": "machine2 for sale",
+                "createdAt": "2024-06-13T21:20:08.000Z",
+                "updatedAt": "2024-06-13T21:20:08.000Z"
+            },
+            {
+                "id": 21,
+                "OwnerID": 1,
+                "Tools": "machine 2",
+                "Sold": false,
+                "Description": "machine2 for sale",
+                "createdAt": "2024-06-13T21:20:11.000Z",
+                "updatedAt": "2024-06-13T21:20:11.000Z"
+            },
+            {
+                "id": 22,
+                "OwnerID": 1,
+                "Tools": "machine 2",
+                "Sold": false,
+                "Description": "machine2 for sale",
+                "createdAt": "2024-06-13T21:20:12.000Z",
+                "updatedAt": "2024-06-13T21:20:12.000Z"
+            },
+            {
+                "id": 23,
+                "OwnerID": 1,
+                "Tools": "machine 3",
+                "Sold": false,
+                "Description": "machine2 for sale",
+                "createdAt": "2024-06-13T21:20:15.000Z",
+                "updatedAt": "2024-06-13T21:20:15.000Z"
+            },
+            {
+                "id": 24,
+                "OwnerID": 1,
+                "Tools": "Shovel",
+                "Sold": true,
+                "Description": "Shovel sold!",
+                "createdAt": "2024-06-13T21:20:22.000Z",
+                "updatedAt": "2024-06-13T21:30:11.000Z"
+            },
+            {
+                "id": 25,
+                "OwnerID": 1,
+                "Tools": "machine 5",
+                "Sold": false,
+                "Description": "machine5 for sale",
+                "createdAt": "2024-06-13T21:28:42.000Z",
+                "updatedAt": "2024-06-13T21:28:42.000Z"
+            }
+        ]
+    }
+}
+```
+
+- **Update a resource:**
+  - `PATCH /GreenThumb/v1/resources/:id`
+  - request body: 
+```json
+{
+    "Tools": "Shovel",
+    "Sold": "true",
+    "Description": "Shovel sold!"
+}
+```
+  - Response: Status message
+
+- **Delete a resource:**
+  - `DELETE /GreenThumb/v1/resources/:id`
+  - Request body: Empty
+  - Response: Status message
 Happy gardening with GreenThumb!
