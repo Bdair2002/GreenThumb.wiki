@@ -53,8 +53,48 @@ GreenThumb provides several RESTful API endpoints to interact with the system pr
 `
 
 - **Login:**
-  - `POST /api/login`
-  - Request body: `{ "email": "user@example.com", "password": "password" }`
+  - `POST /GreenThumb/v1/users/login`
+  - Request body: `{
+    "email": "bdair@email.com",
+    "password": "12345"
+}`
+  - Response : {
+    "status": "success",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzE4MzA1ODkwLCJleHAiOjE3MTgzOTIyOTB9.QyhaS-uGz1k0OkBA4QLkf6h_jWHQpmmZYkmQfRjFycE",
+    "data": {
+        "user": {
+            "id": 1,
+            "username": "Bdair2002",
+            "firstname": "Maohammad",
+            "lastname": "Bdair",
+            "email": "bdair@email.com",
+            "role": "user",
+            "Event_ID": null,
+            "createdAt": "2024-06-13T19:02:18.000Z",
+            "updatedAt": "2024-06-13T19:02:18.000Z",
+            "EventID": null
+        }
+    }
+}
+
+- **Forget Password:**
+  - `POST /GreenThumb/v1/users/forgotPassword`
+  - Request body: `{"email" : "bdair@email.com"}`
+  - Response: `{
+    "status": "success",
+    "message": "Token sent to email!"
+}`
+
+- **Reset Password:**
+  - `POST /GreenThumb/v1/users/resetPassword`
+  - Request body: `{
+    "password" : "123",
+    "passwordconfirm": "123"
+}`
+  - Response: `{
+    "status": "success",
+    "message": "Token sent to email!"
+}`
 
 ### Plant Endpoints
 
