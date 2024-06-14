@@ -751,10 +751,85 @@ The followings are only allowed for the admin
   - `DElETE /GreenThumb/v1/gardens/:Name`
   - Request body: Empty
   - Response: Status message
+***
+
+### Plots Endpoints
+- **Plant The Plot:**
+  - `POST /GreenThumb/v1/plots/:id/Crops/:Type`
+  - Request body: 
+  - Response: 
+
+- **Harvest Plot:**
+  - `PATCH /GreenThumb/v1/plots/:id/Crops`
+  - Request body: 
+  - Response: 
+
+- **Update Plot:**
+  - `PATCH /GreenThumb/v1/plots/:id`
+  - Request body: 
+  - Response: 
+
+- **Get All Plots:**
+  - `GET /GreenThumb/v1/plots`
+  - Request body: 
+  - Response: 
+
+- **Get Plots By Garden Id:**
+  - `GET /GreenThumb/v1/plots/garden/:id`
+  - Request body: 
+  - Response: 
+
+- **Get Plots By Id:**
+  - `GET /GreenThumb/v1/plots/:id`
+  - Request body: 
+  - Response: 
+
+- **Delete Plot Using Id:**
+  - `DELETE /GreenThumb/v1/plots/:id`
+  - Request body: 
+  - Response: 
+
+
+- **Get The Rotation Of The Plot:**
+  - `GET /GreenThumb/v1/plots/1/Rotation`
+  - Request body: 
+  - Response: 
+
 
 ***
 
-### External API Endpoints
+### Crops  Endpoints
+- **Get /GreenThumb/v1/crops:**
+  - `GET /GreenThumb/v1/plots/1/Rotation`
+  - Request body: 
+  - Response: 
+
+- **Delete Crops:**
+  - `DELETE /GreenThumb/v1/crops/:id`
+  - Request body: 
+  - Response: 
+
+- **Update Crop:**
+  - `PATCH /GreenThumb/v1/crops/:id`
+  - Request body: 
+  - Response: 
+
+- **Get Crops By Garden Id:**
+  - `GET /GreenThumb/v1/crops/garden/:id`
+  - Request body: 
+  - Response: 
+
+
+- **Get Crops By Plot Id:**
+  - `GET /GreenThumb/v1/crops/plot/:id`
+  - Request body: 
+  - Response: 
+
+
+
+***
+
+### External API  Endpoints
 
 - **Get Weather Data:**
   - `GET /GreenThumb/v1/externalapi/weather/latlon`
