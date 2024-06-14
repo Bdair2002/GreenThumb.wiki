@@ -4,7 +4,31 @@ Welcome to the GreenThumb usage guide! This page will help you understand how to
 
 Once you have set up and started the application as described in the Home page, you can access it by using `http://localhost:3000` in your postman or any API testing tool.
 
+
+## GUI Interface
+
+We implemented a very simple GUI design to demonstrate our usage of the Mapbox external API and to show how server-side rendering works, we render our views on the server and send them back to the client. Server-side rendering is faster than client side, but it is not commonly used because it can become very complex and confusing for larger applications.
+
+You can Login or Signup in the main screen
+
+![image](https://github.com/Bdair2002/GreenThumb/assets/107470382/dfd6692c-958c-4995-92f8-89d20d2515e5)
+
+![image](https://github.com/Bdair2002/GreenThumb/assets/107470382/505b0b33-66de-4ecd-b011-4e38094e77d7)
+
+Users can see all available gardens in case they want to reserve a partnership or an event or just view its information.
+
+![image](https://github.com/Bdair2002/GreenThumb/assets/107470382/09ed6d11-f85c-48bd-80dc-c2c981baef03)
+
+
+Gardens are displayed as cards. When a garden is registered into the system, the owner must specify its longitude and latitude, so that it is shown in our Mapbox
+
+![image](https://github.com/Bdair2002/GreenThumb/assets/107470382/66431dad-1fbe-497c-af94-2b10ecfc7be5)
+
+
+***
+
 ## API Endpoints
+
 
 GreenThumb provides several RESTful API endpoints to interact with the system programmatically. Below are some of the key endpoints:
 
