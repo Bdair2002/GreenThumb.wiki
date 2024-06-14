@@ -569,7 +569,7 @@ The followings are only allowed for the admin
 
 ### External API Endpoints
 
-- **Get Weather Gardening:**
+- **Get Weather Data:**
   - `GET /GreenThumb/v1/externalapi/weather/latlon`
   - Request body: 
 ```json
@@ -681,7 +681,7 @@ The followings are only allowed for the admin
 }
 ```
 
-- **Get Climate Gardening:**
+- **Get Climate Data:**
   - `GET /GreenThumb/v1/externalapi/weather/climate`
   - Request body: 
 ```json
@@ -786,7 +786,7 @@ The followings are only allowed for the admin
    }
 ```
 
-- **Get Soil Gardening:**
+- **Get Garden Soil Data:**
   - `GET /GreenThumb/v1/externalapi/soil/latlon`
   - Request body: 
 ```json
@@ -866,7 +866,7 @@ The followings are only allowed for the admin
     }
 }
 ```
-- **Get Soil Gardening:**
+- **Search Plants:**
   - `GET /GreenThumb/v1/externalapi/soil/plants`
   - Request body: 
 ```json
