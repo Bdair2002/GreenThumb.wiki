@@ -588,6 +588,165 @@ The followings are only allowed for the admin
   - `DELETE /GreenThumb/v1/articles/:id`
   - Request body: Empty
   - Response: Status message
+***
+
+### Gardens Endpoints
+- **Add New Gardens:**
+  - `GET /GreenThumb/v1/gardens/`
+  - Request body: 
+```json
+{
+    "Name":"grenngardens1",
+    "Location":"nublus",
+    "Plots":3,
+    "Sunlight":true,
+    "SoilType":"red",
+    "WaterSource":"test water source",
+    "Latitude":"32.222668",
+    "Longitude":"35.262146"
+}
+```
+  - Response: 
+```json
+{
+    "id": 13,
+    "Name": "grenngardens1",
+    "owner_id": 8,
+    "Location": "nublus",
+    "PlotsNumber": 3,
+    "Sunlight": true,
+    "SoilType": "red",
+    "WaterSource": "test water source",
+    "Latitude": "32.222668",
+    "Longitude": "35.262146",
+    "updatedAt": "2024-06-14T12:49:15.552Z",
+    "createdAt": "2024-06-14T12:49:15.552Z"
+}
+```
+- **Update Gardens:**
+  - `GET /GreenThumb/v1/gardens/`
+  - Request body: 
+```json
+{
+    "Name":"grenngardens1",
+    "Location":"nublus",
+    "Plots":3,
+    "Sunlight":true,
+    "SoilType":"red",
+    "WaterSource":"test water source",
+    "Latitude":"32.222668",
+    "Longitude":"35.262146"
+}
+```
+  - Response:
+
+- **GET All Gardens:**
+  - `GET /GreenThumb/v1/gardens/`
+  - Request body: Empty
+  - Response:
+```json
+{
+    "status": "success",
+    "results": 5,
+    "data": {
+        "data": [
+            {
+                "id": 9,
+                "Name": "grenn2",
+                "owner_id": 5,
+                "Location": "nublus",
+                "PlotsNumber": 3,
+                "Sunlight": true,
+                "SoilType": "red",
+                "WaterSource": "test water source",
+                "Latitude": "32.222668",
+                "Longitude": "35.262146",
+                "createdAt": "2024-06-13T20:14:32.000Z",
+                "updatedAt": "2024-06-13T20:14:32.000Z"
+            },
+            {
+                "id": 10,
+                "Name": "grenn3",
+                "owner_id": 7,
+                "Location": "nublus",
+                "PlotsNumber": 3,
+                "Sunlight": true,
+                "SoilType": "red",
+                "WaterSource": "test water source",
+                "Latitude": "32.222668",
+                "Longitude": "35.262146",
+                "createdAt": "2024-06-13T20:53:26.000Z",
+                "updatedAt": "2024-06-13T20:53:26.000Z"
+            },
+            {
+                "id": 13,
+                "Name": "grenngardens1",
+                "owner_id": 8,
+                "Location": "nublus",
+                "PlotsNumber": 3,
+                "Sunlight": true,
+                "SoilType": "red",
+                "WaterSource": "test water source",
+                "Latitude": "32.222668",
+                "Longitude": "35.262146",
+                "createdAt": "2024-06-14T12:49:15.000Z",
+                "updatedAt": "2024-06-14T12:49:15.000Z"
+            }
+        ]
+    }
+}
+
+```
+
+- **GET My Gardens:**
+  - `GET /GreenThumb/v1/gardens/MyGardens`
+  - Request body: Empty
+  - Response:
+```json
+[
+    {
+        "id": 13,
+        "Name": "grenngardens1",
+        "owner_id": 8,
+        "Location": "nublus",
+        "PlotsNumber": 3,
+        "Sunlight": true,
+        "SoilType": "red",
+        "WaterSource": "test water source",
+        "Latitude": "32.222668",
+        "Longitude": "35.262146",
+        "createdAt": "2024-06-14T12:49:15.000Z",
+        "updatedAt": "2024-06-14T12:49:15.000Z"
+    }
+]
+
+```
+- **GET Gardens By Name:**
+  - `GET /GreenThumb/v1/gardens/:Name`
+  - Request body: Empty
+  - Response:
+```json
+{
+    "id": 10,
+    "Name": "grenn3",
+    "owner_id": 7,
+    "Location": "nublus",
+    "PlotsNumber": 3,
+    "Sunlight": true,
+    "SoilType": "red",
+    "WaterSource": "test water source",
+    "Latitude": "32.222668",
+    "Longitude": "35.262146",
+    "createdAt": "2024-06-13T20:53:26.000Z",
+    "updatedAt": "2024-06-13T20:53:26.000Z"
+}
+
+```
+
+- **DElETE Gardens:**
+  - `GET /GreenThumb/v1/gardens/:Name`
+  - Request body: Empty
+  - Response: Status message
 
 ***
 
