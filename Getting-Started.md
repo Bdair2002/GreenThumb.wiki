@@ -565,6 +565,7 @@ The followings are only allowed for the admin
   - Request body: Empty
   - Response: Status message
 
+***
 
 ### External API Endpoints
 
