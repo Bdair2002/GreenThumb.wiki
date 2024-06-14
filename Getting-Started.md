@@ -1,13 +1,5 @@
 Welcome to the GreenThumb usage guide! This page will help you understand how to use the GreenThumb application, including accessing various features and endpoints.
 
-## Table of Contents
-
-1. [Accessing the Application](#accessing-the-application)
-2. [API Endpoints](#api-endpoints)
-3. [Managing Plants](#managing-plants)
-4. [Watering Schedule](#watering-schedule)
-5. [API Endpoints](#api-endpoints)
-
 ## Accessing the Application
 
 Once you have set up and started the application as described in the Home page, you can access it by using `http://localhost:3000` in your postman or any API testing tool.
@@ -119,10 +111,11 @@ GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
 ```
 
 - **Reset Password:**
-  - `POST /GreenThumb/v1/users/resetPassword`
+  - `POST /GreenThumb/v1/users/resetPassword/token`
   - Request body: 
 ```json
 {
+
     "password" : "123",
     "passwordconfirm": "123"
 }
@@ -134,31 +127,149 @@ GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
     "message": "Token sent to email!"
 }
 ```
+The followings work only if the user is logged in
 
 - **Update Password:**
   - `POST /GreenThumb/v1/users/updatePassword`
   - Request body:
 ```json
 {
+    "passwordcurrent" : "12345"
     "password" : "123",
     "passwordconfirm": "123"
 }
 ```
-  - Response:  
+- **Get My information:**
+  - `POST /GreenThumb/v1/users/me`
+  - Response: 
+```json
+{
+    "status": "success",
+    "data": {
+        "data": {
+            "id": 1,
+            "username": "admin",
+            "firstname": "adbo",
+            "lastname": "last_name",
+            "password": "$2b$12$/2CY3xyGIAg6Q2jhLZVhJ.uGsK1vzBp1o83demgxxC0UUql6uLZYK",
+            "email": "admin@example.com",
+            "role": "user",
+            "Event_ID": null,
+            "createdAt": "2024-06-13T21:36:18.000Z",
+            "updatedAt": "2024-06-13T21:42:05.000Z",
+            "EventID": null
+        }
+    }
+}
+```
+- **Update My information:**
+  - `POST /GreenThumb/v1/users/updateme`
+  - Request body
+```json
+{
+    "firstname":"adbo"
+}
+```
+  - Response: 
+```json
+{
+    "status": "success",
+    "data": {
+        "data": [
+            1
+        ]
+    }
+}
+```
+- **Delete My information:**
+  - `Delete /GreenThumb/v1/users/deleteMe`
 
-### Plant Endpoints
+The followings are only allowed for the admin
 
-- **Get all plants:**
-  - `GET /api/plants`
+- **Get All Users**
+  - `GET /GreenThumb/v1/users/`
+  - Response: All the users in the system
+```
+
+- **Get a specific user :**
+  - `GET /GreenThumb/v1/users/id`
+  - Response: 
+```json
+{
+    "status": "success",
+    "data": {
+        "data": {
+            "id": 1,
+            "username": "admin",
+            "firstname": "adbo",
+            "lastname": "last_name",
+            "password": "$2b$12$/2CY3xyGIAg6Q2jhLZVhJ.uGsK1vzBp1o83demgxxC0UUql6uLZYK",
+            "email": "admin@example.com",
+            "role": "user",
+            "Event_ID": null,
+            "createdAt": "2024-06-13T21:36:18.000Z",
+            "updatedAt": "2024-06-14T08:22:44.000Z",
+            "EventID": null
+        }
+    }
+}
+```
+
+- **Update A user:**
+  - `PATCH /GreenThumb/v1/users/1`
+  - Request body
+```json
+{
+    "firstname":"Ahmad"
+}
+```
+  - Response: 
+```json
+{
+    "status": "success",
+    "data": {
+        "data": [
+            1
+        ]
+    }
+}
+```
+
+- **Delete A User:**
+  - `DELETE /GreenThumb/v1/users/1`
 
 
 
+***
 
-- **Delete a plant:**
-  - `DELETE /api/plants/:id`
-  - Response: Status message
 
 ### Events Endpoints
+
+- **Create an event:**
+  - `POST /GreenThumb/v1/events/`
+  - request body: 
+```json
+{
+    "Garden_ID": "5",
+    "Volunteers":"2",
+    "Description": "Cleaning Gardens"
+}
+```
+  - Response: 
+```json
+{
+    "status": "success",
+    "data": {
+        "data": {
+            "id": 1,
+            "Volunteers": "0",
+            "Description": "Cleaning ",
+            "updatedAt": "2024-06-14T08:33:00.671Z",
+            "createdAt": "2024-06-14T08:33:00.671Z"
+        }
+    }
+}
+```
 
 - **Get all events:**
   - `GET /GreenThumb/v1/events/`
@@ -232,6 +343,8 @@ GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
   - `DELETE /GreenThumb/v1/events/:id`
   - Request body: Empty
   - Response: Status message
+
+***
 
 ### Resources Endpoints
 
@@ -349,6 +462,8 @@ GET /events?id[It]=2&limit=3 will return only 3 documents, with id less than 2
   - `DELETE /GreenThumb/v1/resources/:id`
   - Request body: Empty
   - Response: Status message
+
+***
 
 ### Articles Endpoints
 
