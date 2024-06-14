@@ -756,33 +756,257 @@ The followings are only allowed for the admin
 ### Plots Endpoints
 - **Plant The Plot:**
   - `POST /GreenThumb/v1/plots/:id/Crops/:Type`
-  - Request body: 
+  - Request body: Empty
   - Response: 
+```json
+{
+    "Crop_ID": 1,
+    "Plot_ID": "20",
+    "Garden_ID": 9,
+    "Planting_Date": "2024-06-14T16:12:49.167Z",
+    "Harvested": false,
+    "Type": "apple",
+    "updatedAt": "2024-06-14T16:12:49.200Z",
+    "createdAt": "2024-06-14T16:12:49.200Z"
+}
+
+```
 
 - **Harvest Plot:**
   - `PATCH /GreenThumb/v1/plots/:id/Crops`
-  - Request body: 
-  - Response: 
+  - Request body: Empty
+  - Response: 'Harvested  Successfully'
 
 - **Update Plot:**
   - `PATCH /GreenThumb/v1/plots/:id`
   - Request body: 
+```json
+{
+   
+    "Crop":"orange",
+    "Planting_Date":"2024-06-13 19:47:06"
+    
+}
+
+```
   - Response: 
 
 - **Get All Plots:**
   - `GET /GreenThumb/v1/plots`
-  - Request body: 
-  - Response: 
+  - Request body: Empty
+  - Response:
+ ```json
+{
+    "status": "success",
+    "results": 21,
+    "data": {
+        "data": [
+            {
+                "Plot_ID": 14,
+                "Garden_ID": 7,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-12T22:16:15.000Z",
+                "updatedAt": "2024-06-12T22:16:15.000Z"
+            },
+            {
+                "Plot_ID": 15,
+                "Garden_ID": 7,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-12T22:16:15.000Z",
+                "updatedAt": "2024-06-12T22:16:15.000Z"
+            },
+            {
+                "Plot_ID": 13,
+                "Garden_ID": 7,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-12T22:16:15.000Z",
+                "updatedAt": "2024-06-12T22:16:15.000Z"
+            },
+            {
+                "Plot_ID": 16,
+                "Garden_ID": 8,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-12T22:42:03.000Z",
+                "updatedAt": "2024-06-12T22:42:03.000Z"
+            },
+            {
+                "Plot_ID": 17,
+                "Garden_ID": 8,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-12T22:42:03.000Z",
+                "updatedAt": "2024-06-12T22:42:03.000Z"
+            },
+            {
+                "Plot_ID": 18,
+                "Garden_ID": 8,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-12T22:42:03.000Z",
+                "updatedAt": "2024-06-12T22:42:03.000Z"
+            },
+            {
+                "Plot_ID": 19,
+                "Garden_ID": 9,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-13T20:14:32.000Z",
+                "updatedAt": "2024-06-13T20:14:32.000Z"
+            },
+            {
+                "Plot_ID": 20,
+                "Garden_ID": 9,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-13T20:14:32.000Z",
+                "updatedAt": "2024-06-13T20:14:32.000Z"
+            },
+            {
+                "Plot_ID": 21,
+                "Garden_ID": 9,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-13T20:14:32.000Z",
+                "updatedAt": "2024-06-13T20:14:32.000Z"
+            },
+            {
+                "Plot_ID": 23,
+                "Garden_ID": 10,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-13T20:53:26.000Z",
+                "updatedAt": "2024-06-13T20:53:26.000Z"
+            },
+            {
+                "Plot_ID": 24,
+                "Garden_ID": 10,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-13T20:53:26.000Z",
+                "updatedAt": "2024-06-13T20:53:26.000Z"
+            },
+            {
+                "Plot_ID": 22,
+                "Garden_ID": 10,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-13T20:53:26.000Z",
+                "updatedAt": "2024-06-13T20:53:26.000Z"
+            },
+            {
+                "Plot_ID": 28,
+                "Garden_ID": 13,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-14T12:49:15.000Z",
+                "updatedAt": "2024-06-14T12:49:15.000Z"
+            },
+            {
+                "Plot_ID": 29,
+                "Garden_ID": 13,
+                "Available": true,
+                "Crop": null,
+                "Planting_Date": null,
+                "Harvested_Date": null,
+                "createdAt": "2024-06-14T12:49:15.000Z",
+                "updatedAt": "2024-06-14T12:49:15.000Z"
+            }
+           
+           
+        ]
+    }
+}
+
+```
 
 - **Get Plots By Garden Id:**
   - `GET /GreenThumb/v1/plots/garden/:id`
-  - Request body: 
+  - Request body: Empty 
   - Response: 
+```json
+[
+    {
+        "Plot_ID": 40,
+        "Garden_ID": 20,
+        "Available": true,
+        "Crop": null,
+        "Planting_Date": null,
+        "Harvested_Date": null,
+        "createdAt": "2024-06-14T13:39:09.000Z",
+        "updatedAt": "2024-06-14T13:39:09.000Z"
+    },
+    {
+        "Plot_ID": 41,
+        "Garden_ID": 20,
+        "Available": true,
+        "Crop": null,
+        "Planting_Date": null,
+        "Harvested_Date": null,
+        "createdAt": "2024-06-14T13:39:09.000Z",
+        "updatedAt": "2024-06-14T13:39:09.000Z"
+    },
+    {
+        "Plot_ID": 42,
+        "Garden_ID": 20,
+        "Available": true,
+        "Crop": null,
+        "Planting_Date": null,
+        "Harvested_Date": null,
+        "createdAt": "2024-06-14T13:39:09.000Z",
+        "updatedAt": "2024-06-14T13:39:09.000Z"
+    }
+]
+
+```
+
 
 - **Get Plots By Id:**
   - `GET /GreenThumb/v1/plots/:id`
-  - Request body: 
+  - Request body: Empty
   - Response: 
+```json
+{
+    "Plot_ID": 20,
+    "Garden_ID": 9,
+    "Available": true,
+    "Crop": null,
+    "Planting_Date": "2024-06-14T16:12:49.000Z",
+    "Harvested_Date": "2024-06-14T16:16:56.000Z",
+    "createdAt": "2024-06-13T20:14:32.000Z",
+    "updatedAt": "2024-06-14T16:16:56.000Z"
+}
+```
+
 
 - **Delete Plot Using Id:**
   - `DELETE /GreenThumb/v1/plots/:id`
