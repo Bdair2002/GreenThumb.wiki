@@ -565,4 +565,104 @@ The followings are only allowed for the admin
   - Request body: Empty
   - Response: Status message
 
+
+### External API Endpoints
+
+- **Get Weather gardening:**
+  - `GET /GreenThumb/v1/externalapi/weather/latlon`
+  - Request body: 
+```json
+{
+    "id": 11
+}
+```
+  - Response: 
+```json
+{
+    "garden": {
+        "owner_id": 8,
+        "Location": "nublus",
+        "Latitude": "32.222668",
+        "Longitude": "35.262146"
+    },
+    "weather": {
+        "cod": "200",
+        "message": 0,
+        "cnt": 40,
+        "list": [
+            {
+                "dt": 1718366400,
+                "main": {
+                    "temp": 31.77,
+                    "feels_like": 30.35,
+                    "temp_min": 31.77,
+                    "temp_max": 35.82,
+                    "pressure": 1008,
+                    "sea_level": 1008,
+                    "grnd_level": 951,
+                    "humidity": 28,
+                    "temp_kf": -4.05
+                },
+                "weather": [
+                    {
+                        "id": 800,
+                        "main": "Clear",
+                        "description": "clear sky",
+                        "icon": "01d"
+                    }
+                ],
+                "clouds": {
+                    "all": 0
+                },
+                "wind": {
+                    "speed": 5.97,
+                    "deg": 297,
+                    "gust": 3.53
+                },
+                "visibility": 10000,
+                "pop": 0,
+                "sys": {
+                    "pod": "d"
+                },
+                "dt_txt": "2024-06-14 12:00:00"
+            },
+            {
+                "dt": 1718377200,
+                "main": {
+                    "temp": 32.12,
+                    "feels_like": 30.84,
+                    "temp_min": 32.12,
+                    "temp_max": 32.81,
+                    "pressure": 1008,
+                    "sea_level": 1008,
+                    "grnd_level": 950,
+                    "humidity": 29,
+                    "temp_kf": -0.69
+                },
+                "weather": [
+                    {
+                        "id": 800,
+                        "main": "Clear",
+                        "description": "clear sky",
+                        "icon": "01d"
+                    }
+                ],
+                "clouds": {
+                    "all": 0
+                },
+                "wind": {
+                    "speed": 4.19,
+                    "deg": 297,
+                    "gust": 4.94
+                },
+                "visibility": 10000,
+                "pop": 0,
+                "sys": {
+                    "pod": "d"
+                },
+                "dt_txt": "2024-06-14 15:00:00"
+            }
+}
+```
+
 Happy gardening with GreenThumb!
