@@ -840,47 +840,7 @@ The followings are only allowed for the admin
                 "Harvested_Date": null,
                 "createdAt": "2024-06-12T22:42:03.000Z",
                 "updatedAt": "2024-06-12T22:42:03.000Z"
-            },
-            {
-                "Plot_ID": 17,
-                "Garden_ID": 8,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-12T22:42:03.000Z",
-                "updatedAt": "2024-06-12T22:42:03.000Z"
-            },
-            {
-                "Plot_ID": 18,
-                "Garden_ID": 8,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-12T22:42:03.000Z",
-                "updatedAt": "2024-06-12T22:42:03.000Z"
-            },
-            {
-                "Plot_ID": 19,
-                "Garden_ID": 9,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-13T20:14:32.000Z",
-                "updatedAt": "2024-06-13T20:14:32.000Z"
-            },
-            {
-                "Plot_ID": 20,
-                "Garden_ID": 9,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-13T20:14:32.000Z",
-                "updatedAt": "2024-06-13T20:14:32.000Z"
-            },  
+            }
         ]
     }
 }
