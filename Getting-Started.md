@@ -760,14 +760,14 @@ The followings are only allowed for the admin
   - Response: 
 ```json
 {
-    "Crop_ID": 1,
-    "Plot_ID": "20",
-    "Garden_ID": 9,
-    "Planting_Date": "2024-06-14T16:12:49.167Z",
+    "Crop_ID": 7,
+    "Plot_ID": "10",
+    "Garden_ID": 4,
+    "Planting_Date": "2024-06-14T17:49:56.532Z",
     "Harvested": false,
-    "Type": "apple",
-    "updatedAt": "2024-06-14T16:12:49.200Z",
-    "createdAt": "2024-06-14T16:12:49.200Z"
+    "Type": "mango",
+    "updatedAt": "2024-06-14T17:49:56.578Z",
+    "createdAt": "2024-06-14T17:49:56.578Z"
 }
 
 ```
@@ -790,7 +790,12 @@ The followings are only allowed for the admin
 
 ```
   - Response: 
+```json
+[
+    1
+]
 
+```
 - **Get All Plots:**
   - `GET /GreenThumb/v1/plots`
   - Request body: Empty
@@ -798,48 +803,18 @@ The followings are only allowed for the admin
  ```json
 {
     "status": "success",
-    "results": 21,
+    "results": 1,
     "data": {
         "data": [
             {
-                "Plot_ID": 14,
-                "Garden_ID": 7,
+                "Plot_ID": 10,
+                "Garden_ID": 4,
                 "Available": true,
                 "Crop": null,
                 "Planting_Date": null,
                 "Harvested_Date": null,
-                "createdAt": "2024-06-12T22:16:15.000Z",
-                "updatedAt": "2024-06-12T22:16:15.000Z"
-            },
-            {
-                "Plot_ID": 15,
-                "Garden_ID": 7,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-12T22:16:15.000Z",
-                "updatedAt": "2024-06-12T22:16:15.000Z"
-            },
-            {
-                "Plot_ID": 13,
-                "Garden_ID": 7,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-12T22:16:15.000Z",
-                "updatedAt": "2024-06-12T22:16:15.000Z"
-            },
-            {
-                "Plot_ID": 16,
-                "Garden_ID": 8,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-12T22:42:03.000Z",
-                "updatedAt": "2024-06-12T22:42:03.000Z"
+                "createdAt": "2024-06-14T17:49:00.000Z",
+                "updatedAt": "2024-06-14T17:49:00.000Z"
             }
         ]
     }
@@ -854,34 +829,14 @@ The followings are only allowed for the admin
 ```json
 [
     {
-        "Plot_ID": 40,
-        "Garden_ID": 20,
-        "Available": true,
-        "Crop": null,
-        "Planting_Date": null,
-        "Harvested_Date": null,
-        "createdAt": "2024-06-14T13:39:09.000Z",
-        "updatedAt": "2024-06-14T13:39:09.000Z"
-    },
-    {
-        "Plot_ID": 41,
-        "Garden_ID": 20,
-        "Available": true,
-        "Crop": null,
-        "Planting_Date": null,
-        "Harvested_Date": null,
-        "createdAt": "2024-06-14T13:39:09.000Z",
-        "updatedAt": "2024-06-14T13:39:09.000Z"
-    },
-    {
-        "Plot_ID": 42,
-        "Garden_ID": 20,
-        "Available": true,
-        "Crop": null,
-        "Planting_Date": null,
-        "Harvested_Date": null,
-        "createdAt": "2024-06-14T13:39:09.000Z",
-        "updatedAt": "2024-06-14T13:39:09.000Z"
+        "Plot_ID": 10,
+        "Garden_ID": 4,
+        "Available": false,
+        "Crop": "orange",
+        "Planting_Date": "2024-06-13T16:47:06.000Z",
+        "Harvested_Date": "2024-06-14T17:50:48.000Z",
+        "createdAt": "2024-06-14T17:49:00.000Z",
+        "updatedAt": "2024-06-14T17:52:00.000Z"
     }
 ]
 
@@ -894,58 +849,182 @@ The followings are only allowed for the admin
   - Response: 
 ```json
 {
-    "Plot_ID": 20,
-    "Garden_ID": 9,
-    "Available": true,
-    "Crop": null,
-    "Planting_Date": "2024-06-14T16:12:49.000Z",
-    "Harvested_Date": "2024-06-14T16:16:56.000Z",
-    "createdAt": "2024-06-13T20:14:32.000Z",
-    "updatedAt": "2024-06-14T16:16:56.000Z"
+    "Plot_ID": 10,
+    "Garden_ID": 4,
+    "Available": false,
+    "Crop": "orange",
+    "Planting_Date": "2024-06-13T16:47:06.000Z",
+    "Harvested_Date": "2024-06-14T17:50:48.000Z",
+    "createdAt": "2024-06-14T17:49:00.000Z",
+    "updatedAt": "2024-06-14T17:52:00.000Z"
 }
 ```
 
 
 - **Delete Plot Using Id:**
   - `DELETE /GreenThumb/v1/plots/:id`
-  - Request body: 
-  - Response: 
+  - Request body: Empty
+  - Response: 'Respones 204 no content '
 
 
 - **Get The Rotation Of The Plot:**
   - `GET /GreenThumb/v1/plots/1/Rotation`
-  - Request body: 
+  - Request body: Empty
   - Response: 
+```json
+[
+    {
+        "Crop_ID": 8,
+        "Garden_ID": 4,
+        "Plot_ID": 10,
+        "Type": "orange",
+        "Harvested": false,
+        "Planting_Date": "2024-06-13T16:47:06.000Z",
+        "Harvested_Date": null,
+        "createdAt": "2024-06-14T17:51:34.000Z",
+        "updatedAt": "2024-06-14T17:52:00.000Z"
+    },
+    {
+        "Crop_ID": 7,
+        "Garden_ID": 4,
+        "Plot_ID": 10,
+        "Type": "mango",
+        "Harvested": true,
+        "Planting_Date": "2024-06-14T17:49:56.000Z",
+        "Harvested_Date": "2024-06-14T17:50:48.000Z",
+        "createdAt": "2024-06-14T17:49:56.000Z",
+        "updatedAt": "2024-06-14T17:50:48.000Z"
+    }
+]
+```
 
 
 ***
 
 ### Crops  Endpoints
 - **Get /GreenThumb/v1/crops:**
-  - `GET /GreenThumb/v1/plots/1/Rotation`
-  - Request body: 
+  - Request body: Empty
   - Response: 
+```json
+{
+    "status": "success",
+    "results": 2,
+    "data": {
+        "data": [
+            {
+                "Crop_ID": 9,
+                "Garden_ID": 6,
+                "Plot_ID": 11,
+                "Type": "mango",
+                "Harvested": true,
+                "Planting_Date": "2024-06-14T17:57:41.000Z",
+                "Harvested_Date": "2024-06-14T17:57:49.000Z",
+                "createdAt": "2024-06-14T17:57:41.000Z",
+                "updatedAt": "2024-06-14T17:57:49.000Z"
+            },
+            {
+                "Crop_ID": 10,
+                "Garden_ID": 6,
+                "Plot_ID": 11,
+                "Type": "apple",
+                "Harvested": true,
+                "Planting_Date": "2024-06-14T17:57:55.000Z",
+                "Harvested_Date": "2024-06-14T17:57:57.000Z",
+                "createdAt": "2024-06-14T17:57:55.000Z",
+                "updatedAt": "2024-06-14T17:57:57.000Z"
+            }
+        ]
+    }
+}
+```
 
 - **Delete Crops:**
   - `DELETE /GreenThumb/v1/crops/:id`
-  - Request body: 
-  - Response: 
+  - Request body: Empty
+  - Response: 'Request 204 no content no body'
 
 - **Update Crop:**
   - `PATCH /GreenThumb/v1/crops/:id`
   - Request body: 
+```json
+{
+    "garden_id":"6",
+    "plot_id":"11",
+    "Type":"orange",
+    "harvest_date":"2024-06-13 19:47:06",
+    "planting_date":"2024-06-13 19:47:06"
+
+}
+```
   - Response: 
+```json
+{
+    "status": "success"
+}
+```
 
 - **Get Crops By Garden Id:**
   - `GET /GreenThumb/v1/crops/garden/:id`
-  - Request body: 
+  - Request body: Empty
   - Response: 
+```json
+[
+    {
+        "Crop_ID": 9,
+        "Garden_ID": 6,
+        "Plot_ID": 11,
+        "Type": "mango",
+        "Harvested": true,
+        "Planting_Date": "2024-06-13T16:47:06.000Z",
+        "Harvested_Date": "2024-06-13T16:47:06.000Z",
+        "createdAt": "2024-06-14T17:57:41.000Z",
+        "updatedAt": "2024-06-14T17:59:52.000Z"
+    },
+    {
+        "Crop_ID": 10,
+        "Garden_ID": 6,
+        "Plot_ID": 11,
+        "Type": "apple",
+        "Harvested": true,
+        "Planting_Date": "2024-06-14T17:57:55.000Z",
+        "Harvested_Date": "2024-06-14T17:57:57.000Z",
+        "createdAt": "2024-06-14T17:57:55.000Z",
+        "updatedAt": "2024-06-14T17:57:57.000Z"
+    }
+]
+```
 
 
 - **Get Crops By Plot Id:**
   - `GET /GreenThumb/v1/crops/plot/:id`
-  - Request body: 
+  - Request body: Empty
   - Response: 
+```json
+[
+    {
+        "Crop_ID": 9,
+        "Garden_ID": 6,
+        "Plot_ID": 11,
+        "Type": "mango",
+        "Harvested": true,
+        "Planting_Date": "2024-06-13T16:47:06.000Z",
+        "Harvested_Date": "2024-06-13T16:47:06.000Z",
+        "createdAt": "2024-06-14T17:57:41.000Z",
+        "updatedAt": "2024-06-14T17:59:52.000Z"
+    },
+    {
+        "Crop_ID": 10,
+        "Garden_ID": 6,
+        "Plot_ID": 11,
+        "Type": "apple",
+        "Harvested": true,
+        "Planting_Date": "2024-06-14T17:57:55.000Z",
+        "Harvested_Date": "2024-06-14T17:57:57.000Z",
+        "createdAt": "2024-06-14T17:57:55.000Z",
+        "updatedAt": "2024-06-14T17:57:57.000Z"
+    }
+]
+```
 
 
 
