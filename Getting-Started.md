@@ -880,69 +880,7 @@ The followings are only allowed for the admin
                 "Harvested_Date": null,
                 "createdAt": "2024-06-13T20:14:32.000Z",
                 "updatedAt": "2024-06-13T20:14:32.000Z"
-            },
-            {
-                "Plot_ID": 21,
-                "Garden_ID": 9,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-13T20:14:32.000Z",
-                "updatedAt": "2024-06-13T20:14:32.000Z"
-            },
-            {
-                "Plot_ID": 23,
-                "Garden_ID": 10,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-13T20:53:26.000Z",
-                "updatedAt": "2024-06-13T20:53:26.000Z"
-            },
-            {
-                "Plot_ID": 24,
-                "Garden_ID": 10,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-13T20:53:26.000Z",
-                "updatedAt": "2024-06-13T20:53:26.000Z"
-            },
-            {
-                "Plot_ID": 22,
-                "Garden_ID": 10,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-13T20:53:26.000Z",
-                "updatedAt": "2024-06-13T20:53:26.000Z"
-            },
-            {
-                "Plot_ID": 28,
-                "Garden_ID": 13,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-14T12:49:15.000Z",
-                "updatedAt": "2024-06-14T12:49:15.000Z"
-            },
-            {
-                "Plot_ID": 29,
-                "Garden_ID": 13,
-                "Available": true,
-                "Crop": null,
-                "Planting_Date": null,
-                "Harvested_Date": null,
-                "createdAt": "2024-06-14T12:49:15.000Z",
-                "updatedAt": "2024-06-14T12:49:15.000Z"
-            }
-           
-           
+            },  
         ]
     }
 }
