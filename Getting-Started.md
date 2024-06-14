@@ -983,36 +983,6 @@ The followings are only allowed for the admin
                 "genus": "/api/v1/genus/helianthus"
             }
         },
-        {
-            "id": 4756,
-            "common_name": "Hairy sunflower",
-            "slug": "helianthus-hirsutus",
-            "scientific_name": "Helianthus hirsutus",
-            "year": 1820,
-            "bibliography": "Ann. Nat.: 14 (1820)",
-            "author": "Raf.",
-            "status": "accepted",
-            "rank": "species",
-            "family_common_name": "Aster family",
-            "genus_id": 130,
-            "image_url": "https://bs.plantnet.org/image/o/39112913dfb3ee873e1b4e401a12c8d5f7673924",
-            "synonyms": [
-                "Helianthus diversifolius",
-                "Helianthus hirsutus var. stenophyllus",
-                "Helianthus hirsutus var. leoninus",
-                "Helianthus stenophyllus",
-                "Helianthus hispidulus",
-                "Helianthus hirsutus var. trachyphyllus",
-                "Helianthus leoninus"
-            ],
-            "genus": "Helianthus",
-            "family": "Asteraceae",
-            "links": {
-                "self": "/api/v1/species/helianthus-hirsutus",
-                "plant": "/api/v1/plants/helianthus-hirsutus",
-                "genus": "/api/v1/genus/helianthus"
-            }
-        }
     ],
     "links": {
         "self": "/api/v1/plants/search?q=Sunflower",
