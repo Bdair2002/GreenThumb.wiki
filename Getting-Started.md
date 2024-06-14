@@ -1092,45 +1092,6 @@ The followings are only allowed for the admin
             }
         },
         {
-            "id": 9148,
-            "common_name": "Mexican-sunflower",
-            "slug": "tithonia-rotundifolia",
-            "scientific_name": "Tithonia rotundifolia",
-            "year": 1917,
-            "bibliography": "Contr. Gray Herb. 52: 41 (1917)",
-            "author": "(Mill.) S.F.Blake",
-            "status": "accepted",
-            "rank": "species",
-            "family_common_name": "Aster family",
-            "genus_id": 372,
-            "image_url": "https://bs.plantnet.org/image/o/ca352d556784728fd59ec70545dd0652d3cd3943",
-            "synonyms": [
-                "Urbanisol heterophyllus",
-                "Leighia speciosa",
-                "Tithonia speciosa",
-                "Verbesina szyszylowiczii",
-                "Tagetes rotundifolia",
-                "Tithonia vilmoriniana",
-                "Tithonia aristata",
-                "Tithonia tagetiflora",
-                "Tithonia heterophylla",
-                "Tithonia macrophylla",
-                "Tithonia uniflora",
-                "Urbanisol aristatus",
-                "Urbanisol tagetiflorus var. speciosus",
-                "Urbanisol tagetiflorus var. normalis",
-                "Helianthus speciosus",
-                "Urbanisol tagetiflorus"
-            ],
-            "genus": "Tithonia",
-            "family": "Asteraceae",
-            "links": {
-                "self": "/api/v1/species/tithonia-rotundifolia",
-                "plant": "/api/v1/plants/tithonia-rotundifolia",
-                "genus": "/api/v1/genus/tithonia"
-            }
-        },
-        {
             "id": 215,
             "common_name": "Ashy sunflower",
             "slug": "helianthus-mollis",
