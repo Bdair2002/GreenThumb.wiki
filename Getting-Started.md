@@ -624,21 +624,25 @@ The followings are only allowed for the admin
 }
 ```
 - **Update Gardens:**
-  - `GET /GreenThumb/v1/gardens/`
+  - `PATCH 127.0.0.1:3000/GreenThumb/v1/gardens/:Name`
   - Request body: 
 ```json
 {
-    "Name":"grenngardens1",
-    "Location":"nublus",
-    "Plots":3,
-    "Sunlight":true,
-    "SoilType":"red",
+    "NewName":"newgardens",
+    "Location":"Tulkarm",
+    "Sunlight":false,
+    "SoilType":"reddd",
     "WaterSource":"test water source",
-    "Latitude":"32.222668",
-    "Longitude":"35.262146"
+    "Latitude":"32.319199",
+    "Longitude":"35.064320"
 }
 ```
   - Response:
+```json
+[
+    1
+]
+```
 
 - **GET All Gardens:**
   - `GET /GreenThumb/v1/gardens/`
