@@ -750,7 +750,7 @@ The followings are only allowed for the admin
 - **DElETE Gardens:**
   - `DElETE /GreenThumb/v1/gardens/:Name`
   - Request body: Empty
-  - Response: Status message
+  - Response: 204 Status message
 ***
 
 ### Plots Endpoints
