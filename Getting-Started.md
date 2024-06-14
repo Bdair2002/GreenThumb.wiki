@@ -592,7 +592,7 @@ The followings are only allowed for the admin
 
 ### Gardens Endpoints
 - **Add New Gardens:**
-  - `GET /GreenThumb/v1/gardens/`
+  - `POST /GreenThumb/v1/gardens/`
   - Request body: 
 ```json
 {
@@ -624,7 +624,7 @@ The followings are only allowed for the admin
 }
 ```
 - **Update Gardens:**
-  - `PATCH 127.0.0.1:3000/GreenThumb/v1/gardens/:Name`
+  - `PATCH /GreenThumb/v1/gardens/:Name`
   - Request body: 
 ```json
 {
@@ -748,7 +748,7 @@ The followings are only allowed for the admin
 ```
 
 - **DElETE Gardens:**
-  - `GET /GreenThumb/v1/gardens/:Name`
+  - `DElETE /GreenThumb/v1/gardens/:Name`
   - Request body: Empty
   - Response: Status message
 
