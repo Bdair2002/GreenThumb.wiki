@@ -662,6 +662,21 @@ The followings are only allowed for the admin
                 },
                 "dt_txt": "2024-06-14 15:00:00"
             }
+        ],
+"city": {
+            "id": 282615,
+            "name": "Nablus",
+            "coord": {
+                "lat": 32.2227,
+                "lon": 35.2621
+            },
+            "country": "PS",
+            "population": 130326,
+            "timezone": 10800,
+            "sunrise": 1718332317,
+            "sunset": 1718383603
+        }
+}
 }
 ```
 
