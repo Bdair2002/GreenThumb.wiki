@@ -1156,62 +1156,6 @@ The followings are only allowed for the admin
             }
         },
         {
-            "id": 3035,
-            "common_name": "False sunflower",
-            "slug": "heliopsis-helianthoides",
-            "scientific_name": "Heliopsis helianthoides",
-            "year": 1826,
-            "bibliography": "Hort. Brit.: 487 (1826)",
-            "author": "Sweet",
-            "status": "accepted",
-            "rank": "species",
-            "family_common_name": "Aster family",
-            "genus_id": 160,
-            "image_url": "https://bs.plantnet.org/image/o/d4256f84c20f567b879f92704f5e0dd3f164e157",
-            "synonyms": [],
-            "genus": "Heliopsis",
-            "family": "Asteraceae",
-            "links": {
-                "self": "/api/v1/species/heliopsis-helianthoides",
-                "plant": "/api/v1/plants/heliopsis-helianthoides",
-                "genus": "/api/v1/genus/heliopsis"
-            }
-        },
-        {
-            "id": 6181,
-            "common_name": "Thin-leaf sunflower",
-            "slug": "helianthus-decapetalus",
-            "scientific_name": "Helianthus decapetalus",
-            "year": 1753,
-            "bibliography": "Sp. Pl.: 905 (1753)",
-            "author": "L.",
-            "status": "accepted",
-            "rank": "species",
-            "family_common_name": "Aster family",
-            "genus_id": 130,
-            "image_url": "https://bs.plantnet.org/image/o/6f465ea429606e284404c6394a37c474d6d3c3b7",
-            "synonyms": [
-                "Helianthus dodecapetalus",
-                "Helianthus frondosus",
-                "Helianthus polycephalus",
-                "Helianthus decapetalus var. scrophulariifolius",
-                "Helianthus tenuifolius",
-                "Helianthus strumosus",
-                "Viguiera prostrata",
-                "Helianthus trachelifolius",
-                "Helianthus decapetalus var. frondosus",
-                "Helianthus prostratus",
-                "Helianthus scrophulariifolius"
-            ],
-            "genus": "Helianthus",
-            "family": "Asteraceae",
-            "links": {
-                "self": "/api/v1/species/helianthus-decapetalus",
-                "plant": "/api/v1/plants/helianthus-decapetalus",
-                "genus": "/api/v1/genus/helianthus"
-            }
-        },
-        {
             "id": 22245,
             "common_name": "Canyon sunflower",
             "slug": "venegasia-carpesioides",
