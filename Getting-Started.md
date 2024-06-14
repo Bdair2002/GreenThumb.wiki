@@ -681,4 +681,108 @@ The followings are only allowed for the admin
 }
 ```
 
+- **Get climate gardening:**
+  - `GET /GreenThumb/v1/externalapi/weather/climate`
+  - Request body: 
+```json
+{
+    "id": 11
+}
+```
+  - Response: 
+```json
+{
+    "garden": {
+        "owner_id": 8,
+        "Location": "nublus",
+        "Latitude": "32.222668",
+        "Longitude": "35.262146"
+    },
+    "weather": {
+        "timelines": {
+            "minutely": [
+                {
+                    "time": "2024-06-14T11:01:00Z",
+                    "values": {
+                        "cloudBase": null,
+                        "cloudCeiling": null,
+                        "cloudCover": 0,
+                        "dewPoint": 18.38,
+                        "freezingRainIntensity": 0,
+                        "humidity": 34,
+                        "precipitationProbability": 0,
+                        "pressureSurfaceLevel": 944.35,
+                        "rainIntensity": 0,
+                        "sleetIntensity": 0,
+                        "snowIntensity": 0,
+                        "temperature": 36.88,
+                        "temperatureApparent": 38.78,
+                        "uvHealthConcern": 3,
+                        "uvIndex": 8,
+                        "visibility": 16,
+                        "weatherCode": 1000,
+                        "windDirection": 300.88,
+                        "windGust": 6.31,
+                        "windSpeed": 5.63
+                    }
+                },
+                {
+                    "time": "2024-06-14T11:02:00Z",
+                    "values": {
+                        "cloudBase": null,
+                        "cloudCeiling": null,
+                        "cloudCover": 0,
+                        "dewPoint": 18.38,
+                        "freezingRainIntensity": 0,
+                        "humidity": 34.05,
+                        "precipitationProbability": 0,
+                        "pressureSurfaceLevel": 944.2,
+                        "rainIntensity": 0,
+                        "sleetIntensity": 0,
+                        "snowIntensity": 0,
+                        "temperature": 36.85,
+                        "temperatureApparent": 38.74,
+                        "uvHealthConcern": 3,
+                        "uvIndex": 8,
+                        "visibility": 16,
+                        "weatherCode": 1000,
+                        "windDirection": 300.88,
+                        "windGust": 6.33,
+                        "windSpeed": 5.63
+                    }
+                },
+                {
+                    "time": "2024-06-14T11:03:00Z",
+                    "values": {
+                        "cloudBase": null,
+                        "cloudCeiling": null,
+                        "cloudCover": 0,
+                        "dewPoint": 18.38,
+                        "freezingRainIntensity": 0,
+                        "humidity": 34.1,
+                        "precipitationProbability": 0,
+                        "pressureSurfaceLevel": 944.06,
+                        "rainIntensity": 0,
+                        "sleetIntensity": 0,
+                        "snowIntensity": 0,
+                        "temperature": 36.82,
+                        "temperatureApparent": 38.71,
+                        "uvHealthConcern": 3,
+                        "uvIndex": 8,
+                        "visibility": 16,
+                        "weatherCode": 1000,
+                        "windDirection": 300.88,
+                        "windGust": 6.34,
+                        "windSpeed": 5.63
+                    }
+                }
+            ]
+        },
+ "location": {
+            "lat": 32.222668,
+            "lon": 35.262146
+        }
+      }
+   }
+```
 Happy gardening with GreenThumb!
