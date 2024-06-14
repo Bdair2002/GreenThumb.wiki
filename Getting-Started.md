@@ -941,7 +941,7 @@ The followings are only allowed for the admin
 - **Delete Crops:**
   - `DELETE /GreenThumb/v1/crops/:id`
   - Request body: Empty
-  - Response: 'Request 204 no content no body'
+  - Response: 'Request 204 no content'
 
 - **Update Crop:**
   - `PATCH /GreenThumb/v1/crops/:id`
