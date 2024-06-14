@@ -1,5 +1,11 @@
 Welcome to the GreenThumb usage guide! This page will help you understand how to use the GreenThumb application, including accessing various features and endpoints.
 
+The Green Thumb Project (v1) is our initial version focused on promoting sustainable gardening. It includes community workshops, creating gardens, and a digital platform for gardening tips.
+
+In the future, we plan to develop Green Thumb Project (v2). This new version will enhance and expand on v1 without changing the existing work. Improvements could include vertical gardening techniques, smart irrigation systems, and an upgraded digital platform with interactive forums and virtual garden tours.
+
+By evolving the project, we aim to make sustainable gardening more accessible and efficient for all.
+
 ## Accessing the Application
 
 Once you have set up and started the application as described in the Home page, you can access it by using `http://localhost:3000` in your postman or any API testing tool.
